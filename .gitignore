@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+# .streamlit/secrets.toml is intentionally committed with an empty key as a template
+*.egg-info/
+dist/
+build/

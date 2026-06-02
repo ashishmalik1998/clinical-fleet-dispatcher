@@ -1,0 +1,5 @@
+streamlit
+pandas
+streamlit-autorefresh
+python-dotenv
+groq
